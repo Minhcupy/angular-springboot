@@ -1,0 +1,14 @@
+<h2>{{ isEdit ? 'Sửa sản phẩm' : 'Thêm sản phẩm' }}</h2>
+
+<form (ngSubmit)="onSubmit()" #f="ngForm">
+  <label>Tên sản phẩm:</label>
+  <input type="text" [(ngModel)]="product.name" name="name" required />
+  <br />
+  <label>Giá:</label>
+  <input type="number" [(ngModel)]="product.price" name="price" required />
+  <br />
+  <label>Mô tả:</label>
+  <input type="text" [(ngModel)]="product.description" name="description" />
+  <br />
+  <button type="submit">Lưu</button>
+</form>

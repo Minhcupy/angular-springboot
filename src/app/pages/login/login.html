@@ -1,0 +1,11 @@
+<h2>Đăng nhập</h2>
+<form (ngSubmit)="onLogin()" #f="ngForm">
+  <label>Tên đăng nhập:</label>
+  <input type="text" [(ngModel)]="username" name="username" required />
+  <br />
+  <label>Mật khẩu:</label>
+  <input type="password" [(ngModel)]="password" name="password" required />
+  <br />
+  <button type="submit">Đăng nhập</button>
+</form>
+<p style="color:red">{{ message }}</p>

@@ -1,0 +1,12 @@
+<header class="app-header">
+  <div class="header-container">
+    <div class="logo">🏪 Quản lý Sản phẩm</div>
+    <nav class="navbar">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">🏠 Trang chủ</a>
+      <a routerLink="/products" *ngIf="auth.isLoggedIn()" routerLinkActive="active">📦 Sản phẩm</a>
+      <a routerLink="/login" *ngIf="!auth.isLoggedIn()" routerLinkActive="active">🔑 Đăng nhập</a>
+      <a routerLink="/register" *ngIf="!auth.isLoggedIn()" routerLinkActive="active">📝 Đăng ký</a>
+      <a href="#" *ngIf="auth.isLoggedIn()" (click)="logout()" class="logout-btn">🚪 Đăng xuất</a>
+    </nav>
+  </div>
+</header>
